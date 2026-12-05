@@ -30,8 +30,7 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 MISTOS_MAINTAINER := kamiinarappCI
 
 # Gms
-WITH_GMS := true
-TARGET_USES_MINI_GAPPS := true
+WITH_GMS := false
 
 # Enable UI enhancements
 TARGET_ENABLE_BLUR := true
