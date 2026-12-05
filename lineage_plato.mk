@@ -25,3 +25,16 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=Xiaomi/plato_global/plato:15/AP3A.240905.015.A2/OS2.0.219.0.VLQMIXM:user/release-keys \
     DeviceProduct=plato \
     SystemName=plato_global
+
+# Set maintainer
+MISTOS_MAINTAINER := kamiinarappCI
+
+# Gms
+WITH_GMS := true
+TARGET_USES_MINI_GAPPS := true
+
+# Enable UI enhancements
+TARGET_ENABLE_BLUR := true
+
+# Additional
+TARGET_SUPPORTS_QUICK_TAP := true
