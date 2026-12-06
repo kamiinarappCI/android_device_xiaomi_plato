@@ -4,3 +4,13 @@ ro.product.mod_device=plato_global
 # Fingerprint
 persist.vendor.sys.fp.udfps.location.X_Y=496,2330
 persist.vendor.sys.fp.udfps.size.width_height=228,228
+
+# mistos prop
+ro.mist.display=1220 x 2712, 120 hz
+ro.mist.battery=5000mah
+ro.mist.soc=Mediatek Dimensity 8100-Ultra
+ro.mist.camera=108MP + 13MP + 2MP
+ro.mist.front=20MP
+ro.mist.platform=MT6895
+ro.mist.screen=6.67’ Amoled
+ro.mist.device.name=Xiaomi 12T
