@@ -26,4 +26,5 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=plato \
     SystemName=plato_global
 
+WITH_GMS := true
 IS_OFFICIAL := true
